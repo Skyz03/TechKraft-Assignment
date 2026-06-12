@@ -1,0 +1,14 @@
+.env
+.DS_Store
+data/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+node_modules/
+dist/
+.vite/
+*.db
+*.db-shm
+*.db-wal
